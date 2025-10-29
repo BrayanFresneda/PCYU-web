@@ -1,0 +1,151 @@
+/* General */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f5f7fa;
+}
+
+/* Barra de navegación */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1976d2;
+    color: white;
+    padding: 15px 30px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Menú principal */
+.menu {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    gap: 25px;
+}
+
+.menu li {
+    position: relative;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.menu a:hover,
+.menu a.active {
+    color: #ffeb3b;
+}
+
+/* Menú desplegable */
+.dropdown-content {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    min-width: 160px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    z-index: 10;
+    border-radius: 8px;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: opacity 0.5s ease, transform 0.5s ease, visibility 0.5s;
+}
+
+/* Enlaces dentro del submenú */
+.dropdown-content a {
+    color: #333;
+    padding: 10px 15px;
+    display: block;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+.dropdown-content a:hover {
+    background-color: #e3f2fd;
+}
+
+/* Mostrar el menú desplegable */
+.dropdown:hover .dropdown-content {
+    opacity: 6;
+    visibility: visible;
+    transform: translateY(0);
+    transition-delay: 0.60s; 
+}
+
+
+/* Usuario y configuración */
+.usuario {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+}
+
+.user-btn {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: white;
+}
+
+.dropdown-content-user {
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: white;
+    min-width: 160px;
+    top: 40px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    border-radius: 8px;
+}
+
+.dropdown-content-user a {
+    color: #333;
+    padding: 10px 15px;
+    display: block;
+    text-decoration: none;
+}
+
+.dropdown-content-user a:hover {
+    background-color: #e3f2fd;
+}
+
+.dropdown-user:hover .dropdown-content-user {
+    display: block;
+}
+
+/* Cerrar sesión */
+a.cerrar {
+    color: red;
+    font-weight: 600;
+}
+
+/* Contenido principal */
+.contenido {
+    padding: 40px;
+    text-align: center;
+}
+
+.contenido h1 {
+    color: #1976d2;
+    font-size: 26px;
+}
+
+.contenido p {
+    color: #555;
+    font-size: 16px;
+}

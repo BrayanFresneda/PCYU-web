@@ -1,0 +1,108 @@
+/* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f9fafc;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Encabezado */
+.header {
+    background: linear-gradient(90deg, #f1f4f9, #e3f2fd);
+    box-shadow: 0 4px 6px rgba(218, 92, 92, 0.1);
+    padding: 15px 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #3ba0c9;
+    background: white;
+    padding: 10px 20px;
+    border-radius: 50px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.logo span {
+    color: #0d47a1;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+/* Navbar */
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+    background-color: #1976d2;
+    color: #fff;
+}
+
+/* Contenido principal */
+main {
+    text-align: center;
+    margin-top: 80px;
+    background: white;
+    border-radius: 20px;
+    padding: 50px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+main h1 {
+    font-size: 2rem;
+    color: #0d47a1;
+    margin-bottom: 15px;
+}
+
+main p {
+    font-size: 1.1rem;
+    color: #555;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .logo {
+        margin-bottom: 10px;
+    }
+}

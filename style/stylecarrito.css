@@ -1,0 +1,40 @@
+body {
+  background-color: #f5f9ff;
+  font-family: 'Poppins', sans-serif;
+}
+
+table {
+  width: 90%;
+  margin: 50px auto;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: #0078d7;
+  color: white;
+}
+
+.total {
+  text-align: right;
+  padding: 20px 5%;
+  font-size: 20px;
+}
+
+button {
+  background-color: #0078d7;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
